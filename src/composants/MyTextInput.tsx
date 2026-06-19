@@ -1,16 +1,15 @@
 import React, { useId } from 'react'
 
-type inputAtrrib ={
+type inputElementType ={
     label: string,
     name: string,
-    placeholder?: string,
-    value: string,
+    value: string | number,
     onValueChange: (e: React.ChangeEvent<HTMLInputElement>) => void,
     required?: boolean
     type?:string
 }
 
-export default function MyTextInput({label, name, placeholder, value, onValueChange, type="text", required=false}:inputAtrrib) {
+export default function MyTextInput({label, name, value, onValueChange, type="text", required=false}:inputElementType) {
 
     const champId = useId();
   return (
@@ -20,7 +19,7 @@ export default function MyTextInput({label, name, placeholder, value, onValueCha
             name={name}
             value={value}
             onChange={onValueChange}
-            placeholder={placeholder}
+            placeholder={label}
             required={required}
             type={type}     
         

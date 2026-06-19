@@ -1,5 +1,5 @@
 import { useState } from "react"
-import MyTextInput from "../composants/MyTextInput"
+
 import type { EcoleForms } from "../utilitaires/MesTypes";
 
 
@@ -20,7 +20,7 @@ export default function EnregistrerEcole() {
         <form onSubmit={saveEcole}>            
             <fieldset>
                 <legend>Information sur l'ecole</legend>
-                <MyTextInput required label="denomination" name="nomEcole" value={ecole.nomEcole}/>
+                
             </fieldset>
             <fieldset>
                 <legend>Information sur le promoteur</legend>
